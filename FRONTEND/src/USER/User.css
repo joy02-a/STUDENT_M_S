@@ -1,0 +1,75 @@
+*{
+    box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.user_container{
+    border: 4px solid black;
+    height: 100vh;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    overflow-y: auto;
+}
+.user_container::-webkit-scrollbar{
+    display: none;
+}
+
+@media (min-width: 1280px) {
+    .user_container{
+        form{
+            border: 2px solid white;
+            background: black;
+            width: 35%;
+            border-radius: 5px;
+            margin-top: 4px;
+            margin-bottom: 4px;
+            
+        }
+
+        input{
+            border: 4px solid red;
+            outline: none;
+            color: black;
+            border-radius: 10px;
+            height: 2.5rem;
+            padding-left: 10px;
+        }
+
+        form .name{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+        }
+        label{
+            padding-left: 2px;
+        }
+        p{
+            padding-left: 2px;
+        }
+        form div{
+            color: white;
+            display: flex;
+            flex-direction: column;
+            margin-top: 1rem;
+        }
+
+        form .user_info{
+            padding-left: 1.4rem;
+            padding-right: 1.4rem;
+        }
+
+        button{
+            background-color: green;
+            margin-bottom: 1rem;
+            height: 3rem;
+        }
+    }
+}
+
